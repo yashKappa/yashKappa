@@ -247,16 +247,24 @@
 
 ## 👀 People I Follow Who Don't Follow Me Back
 
-**6 people**
+**7 people**
 
 <table>
 <tr>
+<td align="center"><a href="https://github.com/Aneesh495"><img src="https://avatars.githubusercontent.com/u/179398431?v=4" width="80" height="80" style="border-radius:50%;"><br>@Aneesh495</a></td>
 <td align="center"><a href="https://github.com/AnowarOHossain"><img src="https://avatars.githubusercontent.com/u/121674201?v=4" width="80" height="80" style="border-radius:50%;"><br>@AnowarOHossain</a></td>
 <td align="center"><a href="https://github.com/aza-ali"><img src="https://avatars.githubusercontent.com/u/63417797?v=4" width="80" height="80" style="border-radius:50%;"><br>@aza-ali</a></td>
 <td align="center"><a href="https://github.com/helallao"><img src="https://avatars.githubusercontent.com/u/78656003?v=4" width="80" height="80" style="border-radius:50%;"><br>@helallao</a></td>
 <td align="center"><a href="https://github.com/kkting2"><img src="https://avatars.githubusercontent.com/u/274658370?v=4" width="80" height="80" style="border-radius:50%;"><br>@kkting2</a></td>
 <td align="center"><a href="https://github.com/NotAFlightRisk"><img src="https://avatars.githubusercontent.com/u/23277273?v=4" width="80" height="80" style="border-radius:50%;"><br>@NotAFlightRisk</a></td>
+</tr>
+<tr>
 <td align="center"><a href="https://github.com/rasidi3112"><img src="https://avatars.githubusercontent.com/u/129738392?v=4" width="80" height="80" style="border-radius:50%;"><br>@rasidi3112</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 </table>
 

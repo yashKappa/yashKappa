@@ -376,7 +376,7 @@
 <td align="center"><a href="https://github.com/s4ntrx"><img src="https://avatars.githubusercontent.com/u/328856308?v=4" width="80" height="80" style="border-radius:50%;"><br>@s4ntrx</a></td>
 <td align="center"><a href="https://github.com/Veldanabwah"><img src="https://avatars.githubusercontent.com/u/346522634?v=4" width="80" height="80" style="border-radius:50%;"><br>@Veldanabwah</a></td>
 <td align="center"><a href="https://github.com/bmxv"><img src="https://avatars.githubusercontent.com/u/366734860?v=4" width="80" height="80" style="border-radius:50%;"><br>@bmxv</a></td>
-<td></td>
+<td align="center"><a href="https://github.com/exxf"><img src="https://avatars.githubusercontent.com/u/368033201?v=4" width="80" height="80" style="border-radius:50%;"><br>@exxf</a></td>
 <td></td>
 <td></td>
 </tr>

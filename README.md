@@ -247,7 +247,7 @@
 
 ## 👀 People I Follow Who Don't Follow Me Back
 
-**9 people**
+**10 people**
 
 <table>
 <tr>
@@ -262,7 +262,7 @@
 <td align="center"><a href="https://github.com/NotAFlightRisk"><img src="https://avatars.githubusercontent.com/u/23277273?v=4" width="80" height="80" style="border-radius:50%;"><br>@NotAFlightRisk</a></td>
 <td align="center"><a href="https://github.com/rasidi3112"><img src="https://avatars.githubusercontent.com/u/129738392?v=4" width="80" height="80" style="border-radius:50%;"><br>@rasidi3112</a></td>
 <td align="center"><a href="https://github.com/Resolutefemi"><img src="https://avatars.githubusercontent.com/u/198766034?v=4" width="80" height="80" style="border-radius:50%;"><br>@Resolutefemi</a></td>
-<td></td>
+<td align="center"><a href="https://github.com/sungeer"><img src="https://avatars.githubusercontent.com/u/26924670?v=4" width="80" height="80" style="border-radius:50%;"><br>@sungeer</a></td>
 <td></td>
 <td></td>
 </tr>
